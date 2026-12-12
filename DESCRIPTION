@@ -1,0 +1,53 @@
+Package: LipidRT
+Type: Package
+Title: Lipid Annotation Curation and Retention Time Prediction for
+        Liquid Chromatography-Mass Spectrometry (LC-MS)-Based
+        Lipidomics Data
+Version: 0.1.0
+Authors@R: c(
+    person(
+        given = "Celia",
+        family = "Regal",
+        email = "celia_regal@iislafe.es",
+        role = c("aut", "cre"),
+	comment = c(ORCID = "0009-0005-6238-5721")),
+    person(
+        given = "Maribel",
+        family = "Alcoriza",
+        email = "maribel_alcoriza@iislafe.es",
+        role = c("aut"),
+        comment = c(ORCID = "0000-0001-5691-2787")),
+    person(
+        given = "Juan Carlos",
+        family = "Garcia",
+        email = "juancarlos_garcia@iislafe.es",
+        role = c("ctb")),
+    person(
+        given = "Marta",
+        family = "Roca",
+        email = "marta_roca@iislafe.es",
+        role = c("ctb")),
+    person(
+        given = "Agustin",
+        family = "Lahoz",
+        email = "agustin.lahoz@uv.es",
+        role = c("ctb")))
+Description: Filtering of incorrect lipid annotations based on previous knowledge of chromatographic Retention time (RT) behaviour and building of RT-based models to increase and improve lipidome coverage.
+Depends: R (>= 4.0), utils, ggplot2
+License: GPL (>= 2)
+LazyData: TRUE
+Imports: readxl, scales, stats, graphics, grDevices, patchwork, DT,
+        shinyWidgets
+Encoding: UTF-8
+Suggests: shiny, shinythemes, shinyjs, plotly
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: no
+Packaged: 2026-11-18 09:23:34 UTC; celia
+Author: Celia Regal [aut, cre] (ORCID: <https://orcid.org/0009-0005-6238-5721>),
+  Maribel Alcoriza [aut] (ORCID: <https://orcid.org/0000-0001-5691-2787>),
+  Juan Carlos Garcia [ctb],
+  Marta Roca [ctb],
+  Agustin Lahoz [ctb]
+Maintainer: Celia Regal <celia_regal@iislafe.es>
+Repository: CRAN
+Date/Publication: 2026-12-12 09:50:13 UTC
